@@ -1,24 +1,38 @@
-🔒 Breach Protocol: Safe Cracker
+# 🔒 Breach Protocol: Safe Cracker v4.0
 
-A cyberpunk-inspired terminal game built using Python, where your mission is simple: break into a secured digital vault before the system locks you out.
+![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
+![License](https://img.shields.io/badge/License-MIT-green.svg)
+![Status](https://img.shields.io/badge/Status-Completed-success.svg)
 
-The vault is protected by a secret 3-digit code. You'll need to use the clues provided after every guess to figure out the correct combination. But be careful — you only have a limited number of attempts before security shuts everything down!
+A cyberpunk-themed terminal mini-game built with Python. Hack into encrypted digital vaults, earn crypto bounties, and build your agent reputation before countermeasures sever your connection.
 
-🎮 How to Play
+---
 
-1. The system randomly generates a secret **3-digit code**, using numbers from 1 to 9.
-2. You get **5 attempts** to guess the correct combination.
-3. After each guess, the terminal gives you clues to help crack the code:
+## 🎮 Game Features
 
-   - 🟢 **[CORRECT]** – The digit is in the secret code and is in the right position.
-   - 🟡 **[CLOSE]** – The digit is part of the code, but it's in the wrong position.
-   - 🔴 **[MISS]** – The digit isn't part of the secret code.
+- **3 Contract Difficulty Tiers:**
+  - 🟢 **Script Kiddie (Easy):** 3 digits | 7 attempts | Bounty: $100 CRED
+  - 🟡 **Operative (Medium):** 4 digits | 5 attempts | Bounty: $300 CRED
+  - 🔴 **Cyber-Psycho (Hard):** 5 digits | 4 attempts | Bounty: $750 CRED
+- **Persistent Career Progression:** Track your total balance ($CRED) and your active Win Streak across multiple contracts.
+- **Wordle/Mastermind Logic:** Two-pass evaluation algorithm accurately handles duplicate digits without giving false clues.
+- **Cyberpunk Terminal Aesthetic:** Custom typewriter text and simulated decryption analysis animations.
 
-Use the clues wisely, figure out the combination, and crack the vault before your attempts run out!
-🚀 Running the Game
-Make sure Python is installed on your system, then open your terminal, navigate to the folder containing the game, and run:
-```bash
-python safe_cracker.py
-```
+---
 
-**Good luck, hacker. The clock is ticking.**
+## 🔍 How Feedback Works
+
+After every override code attempt, the terminal returns a positional security analysis:
+- 🟢 `[CORRECT]`: Right digit in the exact right spot.
+- 🟡 `[CLOSE]`: Digit exists in the cipher, but at a different position.
+- 🔴 `[MISS]`: Digit does not exist in the cipher.
+
+---
+
+## 🚀 How to Play
+
+### In Browser (No Installation)
+1. Press the **`.` (period)** key on this repository to open the GitHub Web Editor.
+2. Open the terminal and run:
+   ```bash
+   python safe_cracker.py
