@@ -1,38 +1,30 @@
-# 🔒 Breach Protocol: Safe Cracker v4.0
+# 🔒 Breach Protocol: Safe Cracker
 
-![Python](https://img.shields.io/badge/Python-3.8+-blue.svg)
-![License](https://img.shields.io/badge/License-MIT-green.svg)
-![Status](https://img.shields.io/badge/Status-Completed-success.svg)
+A command line numeric deduction game built in Python. The objective is to decipher a randomly generated passcode within a set number of attempts using positional clues.
 
-A cyberpunk-themed terminal mini-game built with Python. Hack into encrypted digital vaults, earn crypto bounties, and build your agent reputation before countermeasures sever your connection.
+## How to Play
 
----
+1. Select a security clearance tier:
+   * Script Kiddie (Easy): 3 digits, 7 attempts, $100 reward
+   * Operative (Medium): 4 digits, 5 attempts, $300 reward
+   * Cyber-Psycho (Hard): 5 digits, 4 attempts, $750 reward
 
-## 🎮 Game Features
+2. Enter your guess using digits 1 through 9.
 
-- **3 Contract Difficulty Tiers:**
-  - 🟢 **Script Kiddie (Easy):** 3 digits | 7 attempts | Bounty: $100 CRED
-  - 🟡 **Operative (Medium):** 4 digits | 5 attempts | Bounty: $300 CRED
-  - 🔴 **Cyber-Psycho (Hard):** 5 digits | 4 attempts | Bounty: $750 CRED
-- **Persistent Career Progression:** Track your total balance ($CRED) and your active Win Streak across multiple contracts.
-- **Wordle/Mastermind Logic:** Two-pass evaluation algorithm accurately handles duplicate digits without giving false clues.
-- **Cyberpunk Terminal Aesthetic:** Custom typewriter text and simulated decryption analysis animations.
+3. After each guess, the terminal analyzes your input and returns clues:
+   * 🟢 [CORRECT]: The digit is correct and in the right position.
+   * 🟡 [CLOSE]: The digit exists in the code, but belongs in a different position.
+   * 🔴 [MISS]: The digit does not exist in the code.
 
----
+4. Win by matching the full sequence before your attempts run out. Consecutive breaches build an active win streak and bank in-game credits.
 
-## 🔍 How Feedback Works
+## Running the Project
 
-After every override code attempt, the terminal returns a positional security analysis:
-- 🟢 `[CORRECT]`: Right digit in the exact right spot.
-- 🟡 `[CLOSE]`: Digit exists in the cipher, but at a different position.
-- 🔴 `[MISS]`: Digit does not exist in the cipher.
+### Prerequisites
+* Python 3.8 or higher installed.
 
----
+### Execution
+Run the script directly from your terminal:
 
-## 🚀 How to Play
-
-### In Browser (No Installation)
-1. Press the **`.` (period)** key on this repository to open the GitHub Web Editor.
-2. Open the terminal and run:
-   ```bash
-   python safe_cracker.py
+```bash
+python safe_cracker.py
